@@ -3,10 +3,10 @@ title: "ham-psu"
 github: "AndrewJ-25/ham-psu"
 description: "converting an old PC PSU into a power supply for an HF rig"
 created_at: "2026-12-14"
-total_time: "02:00"
+total_time: "2h"
 ---
 
-## December 14th, 2026: First journal entry!
+# December 14th, 2026: First journal entry!
 
 **Total time spent: 02:00**
 
@@ -66,9 +66,9 @@ https://www.youtube.com/watch?v=5ZNRGGY1JAo
 
 I think I'm getting used to vim now:3. Next time I will look into LC filters and start work on cad. I also need to find a way to preview markdown, preferably in my terminal, without pushing to github or firing up my IDE which eats all my ram. I may also mess with my vim config.
 
-## December 15th, 2026: Customising my vim config and researching LC filters
+# December 15th, 2026: Customising my vim config and researching LC filters
 
-**Total time spent:**
+**Total time spent: 1h**
 
 I followed this useful guide to customise my .vimrc:
 
@@ -77,3 +77,14 @@ https://www.freecodecamp.org/news/vimrc-configuration-guide-customize-your-vim-e
 Now I have line numbers, syntax highlighting and other useful features. I also installed a plugin which lets me open a live preview of markdown in my default browser. This is very helpful as I no longer need to push to github to see my markdown only to find that some part isn't rendering properly.
 
 **Now lets actually do some work on the project!**
+
+# December 15, 2026: Created project on fabricate website.
+<!-- fabricate:entry 6424 -->
+
+Gosh I didn't realise I was supposed to journal on here! So far I've been journalling from my terminal then pushing to github.
+![](https://fabricate.hackclub-assets.com/e61adc12306cc03cf27a38a8dd8ce88e55372fb27a09fec9d46b894bf0493c65/image-png/image.png)
+I wonder if what I write here gets appended to JOURNAL.md automatically?
+
+Adding the 2h I spent doing research yesterday.
+
+**Total time spent: 2h**
