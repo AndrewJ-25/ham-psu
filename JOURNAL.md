@@ -65,3 +65,15 @@ https://www.youtube.com/watch?v=5ZNRGGY1JAo
 - gosh this is very skimpy!
 
 I think I'm getting used to vim now:3. Next time I will look into LC filters and start work on cad. I also need to find a way to preview markdown, preferably in my terminal, without pushing to github or firing up my IDE which eats all my ram. I may also mess with my vim config.
+
+## December 15th, 2026: Customising my vim config and researching LC filters
+
+**Total time spent:**
+
+I followed this useful guide to customise my .vimrc:
+
+https://www.freecodecamp.org/news/vimrc-configuration-guide-customize-your-vim-editor/
+
+Now I have line numbers, syntax highlighting and other useful features. I also installed a plugin which lets me open a live preview of markdown in my default browser. This is very helpful as I no longer need to push to github to see my markdown only to find that some part isn't rendering properly.
+
+**Now lets actually do some work on the project!**
